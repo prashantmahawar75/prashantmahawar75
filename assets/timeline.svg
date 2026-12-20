@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Career timeline">
+  <rect width="1000" height="220" rx="18" fill="#0b1220"/>
+  <line x1="80" y1="100" x2="920" y2="100" stroke="#7fe3ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="840" stroke-dashoffset="840">
+    <animate attributeName="stroke-dashoffset" values="840;0" dur="2.2s" fill="freeze"/>
+  </line>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(110,100)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".4s" begin=".3s" fill="freeze"/>
+      <circle r="9" fill="#0b1220" stroke="#7fe3ff" stroke-width="3"/>
+      <text y="-28" font-size="16" font-weight="700" fill="#e6edf3">2022</text>
+      <text y="36" font-size="13" fill="#9fb3c8">Started B.Tech CSE</text>
+      <text y="54" font-size="13" fill="#9fb3c8">MSIT, GGSIPU</text></g>
+    <g transform="translate(360,100)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".4s" begin=".9s" fill="freeze"/>
+      <circle r="9" fill="#0b1220" stroke="#7fe3ff" stroke-width="3"/>
+      <text y="-28" font-size="16" font-weight="700" fill="#e6edf3">Feb 2025</text>
+      <text y="36" font-size="13" fill="#9fb3c8">SWE Intern</text>
+      <text y="54" font-size="13" fill="#ffb454">Simplify Money</text></g>
+    <g transform="translate(610,100)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".4s" begin="1.5s" fill="freeze"/>
+      <circle r="9" fill="#0b1220" stroke="#7fe3ff" stroke-width="3"/>
+      <text y="-28" font-size="16" font-weight="700" fill="#e6edf3">Jul 2026</text>
+      <text y="36" font-size="13" fill="#9fb3c8">SDE Intern</text>
+      <text y="54" font-size="13" fill="#ffb454">Techlytically</text></g>
+    <g transform="translate(860,100)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".4s" begin="2.1s" fill="freeze"/>
+      <circle r="9" fill="#7be0a4" stroke="#7be0a4" stroke-width="3"/>
+      <circle r="9" fill="none" stroke="#7be0a4" stroke-width="2"><animate attributeName="r" values="9;24" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>
+      <text y="-28" font-size="16" font-weight="700" fill="#e6edf3">Aug 2026</text>
+      <text y="36" font-size="13" fill="#9fb3c8">Software Engineer</text>
+      <text y="54" font-size="13" fill="#7be0a4">Fletch (now)</text></g>
+  </g>
+</svg>
