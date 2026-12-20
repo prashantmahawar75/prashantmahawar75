@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Impact in numbers">
+<defs><clipPath id="r"><rect width="1000" height="300" rx="18"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="1000" height="300" fill="#0b1220"/>
+
+<g transform="translate(20,36)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#ffb454" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#ffb454"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#ffb454">1000+</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">LeetCode problems solved</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#ffb454" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
+</g>
+
+<g transform="translate(350,36)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#ffb454" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#ffb454"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#ffb454">1938</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">Peak contest rating (Knight)</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#ffb454" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="0.45s" fill="freeze"/></rect>
+</g>
+
+<g transform="translate(680,36)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#7fe3ff" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#7fe3ff"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#7fe3ff">8.85</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">GPA out of 10, B.Tech CSE</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#7fe3ff" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="0.6s" fill="freeze"/></rect>
+</g>
+
+<g transform="translate(20,162)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#7fe3ff" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#7fe3ff"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#7fe3ff">48</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">editor panels with desktop/mobile style sync</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#7fe3ff" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="0.75s" fill="freeze"/></rect>
+</g>
+
+<g transform="translate(350,162)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.6s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#7be0a4" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#7be0a4"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#7be0a4">30%</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">DynamoDB read capacity cut</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#7be0a4" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="0.9s" fill="freeze"/></rect>
+</g>
+
+<g transform="translate(680,162)" opacity="0">
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.75s" fill="freeze"/>
+<rect width="300" height="112" rx="12" fill="#111b2e" stroke="#7be0a4" stroke-opacity=".35"/>
+<rect x="0" y="0" width="5" height="112" rx="2" fill="#7be0a4"/>
+<text x="26" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#7be0a4">10,000</text>
+<text x="26" y="86" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9fb3c8">rows per CSV/XLS/XLSX bulk import</text>
+<rect x="26" y="96" width="0" height="3" rx="1.5" fill="#7be0a4" opacity=".7"><animate attributeName="width" values="0;248" dur="1.2s" begin="1.05s" fill="freeze"/></rect>
+</g>
+
+</g></svg>
