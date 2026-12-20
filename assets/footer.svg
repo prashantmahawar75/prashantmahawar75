@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" preserveAspectRatio="none">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d2230"/><stop offset="1" stop-color="#12303b"/></linearGradient></defs>
+  <path fill="#7fe3ff" fill-opacity=".12" d="M0 60 Q 125 20 250 60 T 500 60 T 750 60 T 1000 60 V120 H0Z">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-250 0" dur="8s" repeatCount="indefinite"/></path>
+  <path fill="url(#g)" d="M-250 80 Q -125 45 0 80 T 250 80 T 500 80 T 750 80 T 1000 80 T 1250 80 V120 H-250Z">
+    <animateTransform attributeName="transform" type="translate" values="0 0;250 0" dur="10s" repeatCount="indefinite"/></path>
+</svg>
